@@ -147,8 +147,8 @@ Este projeto está licenciado sob a **MIT License**. Consulte o arquivo [LICENSE
 
 ## 📌 Contato
 📧 Email: `seuemail@exemplo.com`  
-🌐 LinkedIn: [Seu Perfil](www.linkedin.com/in/claudio-soares-da-costa-junior-b7b06833)  
-📂 GitHub: [Seu GitHub](https://github.com/clacostta)  
+🌐 LinkedIn: www.linkedin.com/in/claudio-soares-da-costa-junior-b7b06833  
+📂 GitHub: https://github.com/clacostta  
 
 ---
 
